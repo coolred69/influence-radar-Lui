@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T04:44:26Z",
+  "generated_at": "2026-11-29T05:12:13Z",
   "methodology": "fundamental_score = 0.4*(Piotroski/9*100) + 0.3*(clip(AltmanZ,0,10)/10*100) + 0.3*(clip(upside%,-20,50) 정규화)",
   "results": [
     {
@@ -17,10 +17,10 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": true
       },
-      "altman_z": 31.01,
-      "upside_pct": 55.9,
+      "altman_z": 31.03,
+      "upside_pct": 55.8,
       "roa_pct": 5.55,
-      "market_cap_usd": 696037795100,
+      "market_cap_usd": 696283808600,
       "fundamental_score": 91.1
     },
     {
@@ -38,32 +38,11 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": false
       },
-      "altman_z": 13.32,
-      "upside_pct": 51.8,
+      "altman_z": 13.69,
+      "upside_pct": 46.5,
       "roa_pct": 22.2,
-      "market_cap_usd": 3235509896991.0005,
-      "fundamental_score": 86.7
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "piotroski": 9,
-      "piotroski_detail": {
-        "roa_positive": true,
-        "cfo_positive": true,
-        "roa_improved": true,
-        "cfo_over_ni": true,
-        "leverage_decreased": true,
-        "liquidity_improved": true,
-        "no_new_shares": true,
-        "gross_margin_improved": true,
-        "asset_turnover_improved": true
-      },
-      "altman_z": 12.75,
-      "upside_pct": -0.4,
-      "roa_pct": 32.67,
-      "market_cap_usd": 4978150432000,
-      "fundamental_score": 78.4
+      "market_cap_usd": 3349039139518,
+      "fundamental_score": 85.2
     },
     {
       "ticker": "NVDA",
@@ -80,11 +59,32 @@
         "gross_margin_improved": false,
         "asset_turnover_improved": false
       },
-      "altman_z": 41.51,
-      "upside_pct": 114.3,
+      "altman_z": 48.8,
+      "upside_pct": 70.0,
       "roa_pct": 58.06,
-      "market_cap_usd": 3025273000000,
+      "market_cap_usd": 3626809000000,
       "fundamental_score": 77.8
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "piotroski": 9,
+      "piotroski_detail": {
+        "roa_positive": true,
+        "cfo_positive": true,
+        "roa_improved": true,
+        "cfo_over_ni": true,
+        "leverage_decreased": true,
+        "liquidity_improved": true,
+        "no_new_shares": true,
+        "gross_margin_improved": true,
+        "asset_turnover_improved": true
+      },
+      "altman_z": 13.23,
+      "upside_pct": -4.9,
+      "roa_pct": 32.67,
+      "market_cap_usd": 5210374988000,
+      "fundamental_score": 76.5
     },
     {
       "ticker": "META",
@@ -101,32 +101,11 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": false
       },
-      "altman_z": 7.79,
-      "upside_pct": 49.0,
+      "altman_z": 8.49,
+      "upside_pct": 32.4,
       "roa_pct": 16.52,
-      "market_cap_usd": 1433642209170,
-      "fundamental_score": 75.2
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "piotroski": 5,
-      "piotroski_detail": {
-        "roa_positive": true,
-        "cfo_positive": true,
-        "roa_improved": false,
-        "cfo_over_ni": true,
-        "leverage_decreased": false,
-        "liquidity_improved": true,
-        "no_new_shares": false,
-        "gross_margin_improved": true,
-        "asset_turnover_improved": false
-      },
-      "altman_z": 16.47,
-      "upside_pct": 31.1,
-      "roa_pct": 2.8,
-      "market_cap_usd": 1366942752886,
-      "fundamental_score": 74.1
+      "market_cap_usd": 1607773498487,
+      "fundamental_score": 70.1
     },
     {
       "ticker": "AMZN",
@@ -143,11 +122,11 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": false
       },
-      "altman_z": 5.66,
-      "upside_pct": 32.8,
+      "altman_z": 5.77,
+      "upside_pct": 29.0,
       "roa_pct": 9.49,
-      "market_cap_usd": 2668889342000,
-      "fundamental_score": 70.7
+      "market_cap_usd": 2747824972000,
+      "fundamental_score": 69.4
     },
     {
       "ticker": "MSFT",
@@ -164,11 +143,32 @@
         "gross_margin_improved": false,
         "asset_turnover_improved": false
       },
-      "altman_z": 8.67,
-      "upside_pct": 27.4,
+      "altman_z": 8.79,
+      "upside_pct": 25.3,
       "roa_pct": 17.64,
-      "market_cap_usd": 3598137578800,
-      "fundamental_score": 68.5
+      "market_cap_usd": 3659997741500,
+      "fundamental_score": 68.0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "piotroski": 5,
+      "piotroski_detail": {
+        "roa_positive": true,
+        "cfo_positive": true,
+        "roa_improved": false,
+        "cfo_over_ni": true,
+        "leverage_decreased": false,
+        "liquidity_improved": true,
+        "no_new_shares": false,
+        "gross_margin_improved": true,
+        "asset_turnover_improved": false
+      },
+      "altman_z": 18.81,
+      "upside_pct": 13.4,
+      "roa_pct": 2.8,
+      "market_cap_usd": 1581103178400,
+      "fundamental_score": 66.5
     }
   ]
 }
