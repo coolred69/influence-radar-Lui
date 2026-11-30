@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-29T04:45:38.052558",
+  "timestamp": "2026-11-30T05:19:33.135278",
   "period": "2023-01-24 to 2026-11-17",
   "results": {
     "total_signals": 178,
     "correct_predictions": 61,
     "accuracy": 34.27,
-    "avg_return": 1.46,
+    "avg_return": 1.55,
     "by_person": {
       "이재용": {
         "total": 14,
@@ -53,7 +53,7 @@
         "total": 20,
         "hits": 7,
         "accuracy_pct": 35.0,
-        "avg_return": 2.9
+        "avg_return": 3.7
       },
       "Elon Musk": {
         "total": 17,
@@ -133,7 +133,7 @@
         "total": 22,
         "hits": 8,
         "accuracy_pct": 36.4,
-        "avg_return": 2.59
+        "avg_return": 3.32
       },
       "EV/Auto": {
         "total": 17,
@@ -185,7 +185,7 @@
       }
     },
     "max_return": 39.37,
-    "min_return": -19.25,
+    "min_return": -18.98,
     "positive_return_rate": 50.56
   }
 }
