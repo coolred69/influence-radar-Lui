@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-01T10:17:14.585987",
+  "detected_at": "2026-12-02T17:06:58.355641",
   "us": {
     "regime": "SIDEWAYS",
     "confidence": 0.65,
@@ -10,13 +10,13 @@
       "SIDEWAYS": 0.65
     },
     "metrics": {
-      "price": 732.92,
-      "ma50": 756.63,
+      "price": 739.13,
+      "ma50": 755.25,
       "ma200": NaN,
-      "vol_20d_ann": 32.0,
+      "vol_20d_ann": 32.2,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -3.97,
+      "ret_30d_pct": -3.89,
       "above_ma200": false,
       "golden_cross": false
     },
@@ -26,38 +26,38 @@
     }
   },
   "kr": {
-    "regime": "SIDEWAYS",
-    "confidence": 0.65,
+    "regime": "BEAR",
+    "confidence": 0.55,
     "scores": {
       "BULL": 0.0,
-      "BEAR": 0.35,
+      "BEAR": 0.55,
       "VOLATILE": 0.0,
-      "SIDEWAYS": 0.65
+      "SIDEWAYS": 0.45
     },
     "metrics": {
-      "price": 83095.0,
-      "ma50": 91434.74,
+      "price": 84135.0,
+      "ma50": 90994.86,
       "ma200": NaN,
-      "vol_20d_ann": 66.6,
+      "vol_20d_ann": 66.8,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -4.08,
+      "ret_30d_pct": -6.1,
       "above_ma200": false,
       "golden_cross": false
     },
     "thresholds": {
-      "buy": 0.7,
-      "watch": 0.55
+      "buy": 0.8,
+      "watch": 0.65
     }
   },
   "combined": {
-    "regime": "SIDEWAYS",
-    "confidence": 0.65,
+    "regime": "BEAR",
+    "confidence": 0.55,
     "thresholds": {
-      "buy": 0.7,
-      "watch": 0.55
+      "buy": 0.8,
+      "watch": 0.65
     },
-    "score_multiplier": 0.93,
-    "note": "🟡 횡보 — BUY 조건 약간 강화"
+    "score_multiplier": 0.75,
+    "note": "🔴 비관적 국면 — BUY 기준 강화됨"
   }
 }
