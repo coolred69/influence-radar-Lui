@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T08:07:42.151094",
+  "generated_at": "2026-12-06T08:24:11.775256",
   "version": "v2",
-  "generation": 133,
-  "coordinate_sig": "IR-COORD-G133-576C5D4D-AUC71-S5",
+  "generation": 138,
+  "coordinate_sig": "IR-COORD-G138-576C5D4D-AUC71-S5",
   "active_indicators": [
     "cross_val",
     "gap_persistence",
@@ -13,22 +13,22 @@
     "vol_price_divergence"
   ],
   "indicator_labels": {
-    "support_proximity": "지지선 근접도",
+    "gap_persistence": "갭 유지력",
+    "market_rel_strength": "시장대비 상대강도",
     "pre_run_inv": "사전 모멘텀(역)",
+    "hit_rate": "인물 과거 적중률",
     "cross_val": "다중 검증 점수",
     "vol_price_divergence": "가격-거래량 다이버전스",
-    "hit_rate": "인물 과거 적중률",
-    "market_rel_strength": "시장대비 상대강도",
-    "gap_persistence": "갭 유지력"
+    "support_proximity": "지지선 근접도"
   },
   "univariate_auc": {
-    "support_proximity": 0.4901,
+    "gap_persistence": 0.5139,
+    "market_rel_strength": 0.5424,
     "pre_run_inv": 0.4953,
+    "hit_rate": 0.6861,
     "cross_val": 0.5668,
     "vol_price_divergence": 0.4968,
-    "hit_rate": 0.6861,
-    "market_rel_strength": 0.5424,
-    "gap_persistence": 0.5139
+    "support_proximity": 0.4901
   },
   "optimal_weights": {
     "cross_val": 0.0895,
@@ -2414,6 +2414,84 @@
       "accuracy": 65.38,
       "sharpe": 0.7438,
       "coordinate_sig": "IR-COORD-G133-576C5D4D-AUC71-S5"
+    },
+    {
+      "generation": 134,
+      "timestamp": "2026-12-06T08:21:58.916101",
+      "active_count": 8,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [
+        "squeeze_breakout"
+      ],
+      "train_auc": 0.7049,
+      "test_auc": 0.6379,
+      "overfit_gap": 0.067,
+      "accuracy": 62.96,
+      "sharpe": 0.6826,
+      "coordinate_sig": "IR-COORD-G134-A4C6EAA1-AUC67-S5"
+    },
+    {
+      "generation": 135,
+      "timestamp": "2026-12-06T08:22:38.428049",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [
+        "squeeze_breakout"
+      ],
+      "added": [],
+      "train_auc": 0.756,
+      "test_auc": 0.6091,
+      "overfit_gap": 0.1469,
+      "accuracy": 65.38,
+      "sharpe": 0.7438,
+      "coordinate_sig": "IR-COORD-G135-576C5D4D-AUC71-S5"
+    },
+    {
+      "generation": 136,
+      "timestamp": "2026-12-06T08:23:05.303256",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.756,
+      "test_auc": 0.6091,
+      "overfit_gap": 0.1469,
+      "accuracy": 65.38,
+      "sharpe": 0.7438,
+      "coordinate_sig": "IR-COORD-G136-576C5D4D-AUC71-S5"
+    },
+    {
+      "generation": 137,
+      "timestamp": "2026-12-06T08:23:32.854594",
+      "active_count": 8,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [
+        "trend_dir_20"
+      ],
+      "train_auc": 0.7541,
+      "test_auc": 0.5391,
+      "overfit_gap": 0.215,
+      "accuracy": 56.58,
+      "sharpe": 0.5362,
+      "coordinate_sig": "IR-COORD-G137-AE5A6B06-AUC70-S3"
+    },
+    {
+      "generation": 138,
+      "timestamp": "2026-12-06T08:24:11.775246",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [
+        "trend_dir_20"
+      ],
+      "added": [],
+      "train_auc": 0.756,
+      "test_auc": 0.6091,
+      "overfit_gap": 0.1469,
+      "accuracy": 65.38,
+      "sharpe": 0.7438,
+      "coordinate_sig": "IR-COORD-G138-576C5D4D-AUC71-S5"
     }
   ],
   "data_stats": {
