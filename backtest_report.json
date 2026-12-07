@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T04:58:54.628762",
+  "timestamp": "2026-12-07T05:22:28.278699",
   "period": "2023-01-24 to 2026-11-17",
   "results": {
     "total_signals": 178,
@@ -53,7 +53,7 @@
         "total": 20,
         "hits": 7,
         "accuracy_pct": 35.0,
-        "avg_return": 3.7
+        "avg_return": 3.75
       },
       "Elon Musk": {
         "total": 17,
@@ -133,7 +133,7 @@
         "total": 22,
         "hits": 8,
         "accuracy_pct": 36.4,
-        "avg_return": 3.32
+        "avg_return": 3.36
       },
       "EV/Auto": {
         "total": 17,
