@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-06T02:52:17.617993",
+  "detected_at": "2026-12-07T02:56:34.122104",
   "us": {
     "regime": "SIDEWAYS",
     "confidence": 0.65,
@@ -26,38 +26,38 @@
     }
   },
   "kr": {
-    "regime": "BEAR",
-    "confidence": 0.55,
+    "regime": "SIDEWAYS",
+    "confidence": 0.65,
     "scores": {
       "BULL": 0.0,
-      "BEAR": 0.55,
+      "BEAR": 0.35,
       "VOLATILE": 0.0,
-      "SIDEWAYS": 0.45
+      "SIDEWAYS": 0.65
     },
     "metrics": {
-      "price": 82330.0,
-      "ma50": 89966.05,
+      "price": 82420.0,
+      "ma50": 89380.03,
       "ma200": NaN,
-      "vol_20d_ann": 62.9,
+      "vol_20d_ann": 62.8,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -5.31,
+      "ret_30d_pct": -4.02,
       "above_ma200": false,
       "golden_cross": false
     },
     "thresholds": {
-      "buy": 0.8,
-      "watch": 0.65
+      "buy": 0.7,
+      "watch": 0.55
     }
   },
   "combined": {
-    "regime": "BEAR",
-    "confidence": 0.55,
+    "regime": "SIDEWAYS",
+    "confidence": 0.65,
     "thresholds": {
-      "buy": 0.8,
-      "watch": 0.65
+      "buy": 0.7,
+      "watch": 0.55
     },
-    "score_multiplier": 0.75,
-    "note": "🔴 비관적 국면 — BUY 기준 강화됨"
+    "score_multiplier": 0.93,
+    "note": "🟡 횡보 — BUY 조건 약간 강화"
   }
 }
