@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-10T10:03:54.050335",
+  "detected_at": "2026-12-11T11:14:49.952554",
   "us": {
     "regime": "BEAR",
     "confidence": 0.55,
@@ -10,13 +10,13 @@
       "SIDEWAYS": 0.45
     },
     "metrics": {
-      "price": 724.75,
-      "ma50": 751.28,
+      "price": 703.5,
+      "ma50": 750.09,
       "ma200": NaN,
-      "vol_20d_ann": 26.5,
+      "vol_20d_ann": 27.6,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -5.84,
+      "ret_30d_pct": -8.91,
       "above_ma200": false,
       "golden_cross": false
     },
@@ -35,13 +35,13 @@
       "SIDEWAYS": 0.45
     },
     "metrics": {
-      "price": 83695.0,
-      "ma50": 87702.99,
+      "price": 78885.0,
+      "ma50": 87092.9,
       "ma200": NaN,
-      "vol_20d_ann": 60.9,
+      "vol_20d_ann": 64.1,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -11.4,
+      "ret_30d_pct": -13.12,
       "above_ma200": false,
       "golden_cross": false
     },
