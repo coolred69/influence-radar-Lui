@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:53:28Z (자동 생성)",
+  "generated_at": "2026-12-11T12:10:59Z (자동 생성)",
   "methodology": {
     "US": "fundamental_score = 0.4*(Piotroski/9*100) + 0.3*(clip(AltmanZ,0,10)/10*100) + 0.3*(clip(목표주가업사이드%,-20,50) 정규화); final_score = 0.5*fundamental + 0.5*기술점수(보정)",
     "KR": "fundamental_score = 0.5*(Piotroski/9*100) + 0.5*(clip(AltmanZ,0,10)/10*100) — 애널리스트 목표주가 불가능(DART 미제공)으로 제외; final_score = 0.5*fundamental + 0.5*기술점수(보정)",
@@ -92,8 +92,8 @@
       "altman_z": 2.5,
       "upside_pct": null,
       "fundamental_score": 56.9,
-      "tech_score": 49.0,
-      "final_score": 53.0
+      "tech_score": 48.9,
+      "final_score": 52.9
     },
     {
       "market": "KR",
@@ -136,8 +136,8 @@
       "altman_z": 2.13,
       "upside_pct": null,
       "fundamental_score": 49.5,
-      "tech_score": 30.9,
-      "final_score": 40.2
+      "tech_score": 30.8,
+      "final_score": 40.1
     },
     {
       "market": "KR",
@@ -191,8 +191,8 @@
       "altman_z": 0.8,
       "upside_pct": null,
       "fundamental_score": 26.2,
-      "tech_score": 43.7,
-      "final_score": 35.0
+      "tech_score": 44.0,
+      "final_score": 35.1
     },
     {
       "market": "KR",
