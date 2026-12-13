@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:21:31.132691",
+  "generated_at": "2026-12-13T13:58:31.796474",
   "version": "v2",
   "total_signals": 178,
   "positive_rate": 0.343,
@@ -33,7 +33,7 @@
       "sentiment": "positive",
       "statement": "AI반도체 로드맵",
       "outcome": 0,
-      "signal_price": 65673.1641,
+      "signal_price": 65673.1562,
       "result_price": 66968.1406,
       "actual_return": 1.97,
       "indicators": {
@@ -76,7 +76,7 @@
       "sentiment": "positive",
       "statement": "실적개선 발표",
       "outcome": 1,
-      "signal_price": 61910.7031,
+      "signal_price": 61910.707,
       "result_price": 66186.8281,
       "actual_return": 6.91,
       "indicators": {
@@ -119,8 +119,8 @@
       "sentiment": "positive",
       "statement": "3Q실적서프라이즈",
       "outcome": 1,
-      "signal_price": 62327.875,
-      "result_price": 65691.8984,
+      "signal_price": 62327.8789,
+      "result_price": 65691.8906,
       "actual_return": 5.4,
       "indicators": {
         "rsi_filter": 1.0,
@@ -162,8 +162,8 @@
       "sentiment": "positive",
       "statement": "실적발표예고",
       "outcome": 0,
-      "signal_price": 69382.9062,
-      "result_price": 69852.3516,
+      "signal_price": 69382.8984,
+      "result_price": 69852.3438,
       "actual_return": 0.68,
       "indicators": {
         "rsi_filter": 1.0,
@@ -205,7 +205,7 @@
       "sentiment": "positive",
       "statement": "AI칩 투자발표",
       "outcome": 1,
-      "signal_price": 72199.5391,
+      "signal_price": 72199.5312,
       "result_price": 79318.2578,
       "actual_return": 9.86,
       "indicators": {
@@ -248,7 +248,7 @@
       "sentiment": "positive",
       "statement": "글로벌파트너십",
       "outcome": 0,
-      "signal_price": 74696.8594,
+      "signal_price": 74696.875,
       "result_price": 72810.5781,
       "actual_return": -2.53,
       "indicators": {
@@ -291,8 +291,8 @@
       "sentiment": "positive",
       "statement": "HBM 공급확대",
       "outcome": 0,
-      "signal_price": 225813.75,
-      "result_price": 198251.9219,
+      "signal_price": 225813.7656,
+      "result_price": 198251.9062,
       "actual_return": -12.21,
       "indicators": {
         "rsi_filter": 1.0,
@@ -334,7 +334,7 @@
       "sentiment": "negative",
       "statement": "실적부진 우려",
       "outcome": 0,
-      "signal_price": 62809.2266,
+      "signal_price": 62809.2227,
       "result_price": 58588.8516,
       "actual_return": -6.72,
       "indicators": {
@@ -420,7 +420,7 @@
       "sentiment": "positive",
       "statement": "AI메모리 수요증가",
       "outcome": 0,
-      "signal_price": 51219.1484,
+      "signal_price": 51219.1523,
       "result_price": 51506.8984,
       "actual_return": 0.56,
       "indicators": {
@@ -463,8 +463,8 @@
       "sentiment": "positive",
       "statement": "HBM4 개발완료",
       "outcome": 0,
-      "signal_price": 200840.0312,
-      "result_price": 185923.2656,
+      "signal_price": 200840.0469,
+      "result_price": 185923.2812,
       "actual_return": -7.43,
       "indicators": {
         "rsi_filter": 1.0,
@@ -506,8 +506,8 @@
       "sentiment": "positive",
       "statement": "2분기 실적가이던스",
       "outcome": 0,
-      "signal_price": 52681.2891,
-      "result_price": 52777.7773,
+      "signal_price": 52681.2852,
+      "result_price": 52777.7734,
       "actual_return": 0.18,
       "indicators": {
         "rsi_filter": 1.0,
@@ -549,7 +549,7 @@
       "sentiment": "negative",
       "statement": "2Q25 실적부진(영업이익 -56%YoY)",
       "outcome": 0,
-      "signal_price": 69313.4766,
+      "signal_price": 69313.4688,
       "result_price": 69507.6328,
       "actual_return": 0.28,
       "indicators": {
@@ -592,7 +592,7 @@
       "sentiment": "positive",
       "statement": "3Q25 실적급증(영업이익 +159%QoQ)",
       "outcome": 0,
-      "signal_price": 101508.7578,
+      "signal_price": 101508.7656,
       "result_price": 100241.1172,
       "actual_return": -1.25,
       "indicators": {
@@ -636,7 +636,7 @@
       "statement": "E-GMP 플랫폼 확대",
       "outcome": 0,
       "signal_price": 173026.2031,
-      "result_price": 166819.4062,
+      "result_price": 166819.375,
       "actual_return": -3.59,
       "indicators": {
         "rsi_filter": 1.0,
@@ -678,7 +678,7 @@
       "sentiment": "positive",
       "statement": "2Q 실적호조",
       "outcome": 0,
-      "signal_price": 170184.2188,
+      "signal_price": 170184.1875,
       "result_price": 162218.875,
       "actual_return": -4.68,
       "indicators": {
@@ -764,7 +764,7 @@
       "sentiment": "positive",
       "statement": "전기차 판매목표",
       "outcome": 1,
-      "signal_price": 211915.6875,
+      "signal_price": 211915.7031,
       "result_price": 221888.6719,
       "actual_return": 4.71,
       "indicators": {
@@ -850,11 +850,11 @@
       "sentiment": "positive",
       "statement": "배터리내재화",
       "outcome": 0,
-      "signal_price": 255296.2188,
-      "result_price": 247534.1562,
+      "signal_price": 255296.1719,
+      "result_price": 247534.1719,
       "actual_return": -3.04,
       "indicators": {
-        "rsi_filter": 0.0,
+        "rsi_filter": 1.0,
         "rsi_raw": 65.0,
         "macd_align": 1.0,
         "volume_surge": 0.0,
@@ -881,7 +881,7 @@
         "sentiment": 1.0,
         "cross_val": 0.6666666666666666,
         "news_freq": 0.667,
-        "signal_strength": 0.667
+        "signal_strength": 1.0
       }
     },
     {
@@ -936,7 +936,7 @@
       "sentiment": "positive",
       "statement": "로보틱스투자",
       "outcome": 0,
-      "signal_price": 227489.6719,
+      "signal_price": 227489.6562,
       "result_price": 207349.7188,
       "actual_return": -8.85,
       "indicators": {
@@ -979,7 +979,7 @@
       "sentiment": "positive",
       "statement": "하이브리드전략",
       "outcome": 0,
-      "signal_price": 84659.8125,
+      "signal_price": 84659.8203,
       "result_price": 84928.2891,
       "actual_return": 0.32,
       "indicators": {
@@ -1023,7 +1023,7 @@
       "statement": "1Q 실적발표",
       "outcome": 1,
       "signal_price": 171352.7188,
-      "result_price": 178614.1875,
+      "result_price": 178614.2188,
       "actual_return": 4.24,
       "indicators": {
         "rsi_filter": 1.0,
@@ -1065,8 +1065,8 @@
       "sentiment": "negative",
       "statement": "2Q25 실적부진(관세영향 영업이익 -15.8%)",
       "outcome": 0,
-      "signal_price": 207910.0,
-      "result_price": 203130.4531,
+      "signal_price": 207909.9844,
+      "result_price": 203130.4688,
       "actual_return": -2.3,
       "indicators": {
         "rsi_filter": 1.0,
@@ -1108,7 +1108,7 @@
       "sentiment": "negative",
       "statement": "3Q25 관세영향 본격화(영업이익 -29.2%)",
       "outcome": 1,
-      "signal_price": 256227.3125,
+      "signal_price": 256227.2969,
       "result_price": 269280.4062,
       "actual_return": 5.09,
       "indicators": {
@@ -1237,7 +1237,7 @@
       "sentiment": "positive",
       "statement": "AI반도체 수혜",
       "outcome": 1,
-      "signal_price": 159006.3438,
+      "signal_price": 159006.3281,
       "result_price": 163924.0625,
       "actual_return": 3.09,
       "indicators": {
@@ -1323,7 +1323,7 @@
       "sentiment": "positive",
       "statement": "HBM 점유율확대",
       "outcome": 1,
-      "signal_price": 156667.3438,
+      "signal_price": 156667.3594,
       "result_price": 180854.2188,
       "actual_return": 15.44,
       "indicators": {
@@ -1339,7 +1339,7 @@
         "atr_stability": 0.469,
         "trend_dir_20": 0.0,
         "pre_run_inv": 0.408,
-        "rsi_7": 0.562,
+        "rsi_7": 0.563,
         "rsi_21": 0.329,
         "momentum_10d": 0.733,
         "momentum_20d": 0.0,
@@ -1366,7 +1366,7 @@
       "sentiment": "positive",
       "statement": "엔비디아 공급망",
       "outcome": 1,
-      "signal_price": 188603.75,
+      "signal_price": 188603.7188,
       "result_price": 218439.3438,
       "actual_return": 15.82,
       "indicators": {
@@ -1409,7 +1409,7 @@
       "sentiment": "positive",
       "statement": "1Q 사상최대 실적",
       "outcome": 1,
-      "signal_price": 173833.875,
+      "signal_price": 173833.8594,
       "result_price": 193527.8906,
       "actual_return": 11.33,
       "indicators": {
@@ -1453,7 +1453,7 @@
       "statement": "2Q25 실적호조(영업이익 9.2조)",
       "outcome": 0,
       "signal_price": 263224.0312,
-      "result_price": 255898.6719,
+      "result_price": 255898.6875,
       "actual_return": -2.78,
       "indicators": {
         "rsi_filter": 1.0,
@@ -1624,8 +1624,8 @@
       "sentiment": "positive",
       "statement": "전기차 보조금확대",
       "outcome": 0,
-      "signal_price": 243900.6406,
-      "result_price": 232091.6719,
+      "signal_price": 243900.625,
+      "result_price": 232091.6406,
       "actual_return": -4.84,
       "indicators": {
         "rsi_filter": 1.0,
@@ -1667,7 +1667,7 @@
       "sentiment": "positive",
       "statement": "반도체 국가지원",
       "outcome": 0,
-      "signal_price": 189863.0156,
+      "signal_price": 189863.0312,
       "result_price": 186569.4844,
       "actual_return": -1.73,
       "indicators": {
@@ -2055,7 +2055,7 @@
       "statement": "AI 서비스 출시",
       "outcome": 0,
       "signal_price": 53685.7031,
-      "result_price": 48805.1914,
+      "result_price": 48805.1836,
       "actual_return": -9.09,
       "indicators": {
         "rsi_filter": 0.0,
@@ -2141,7 +2141,7 @@
       "statement": "구조조정 발표",
       "outcome": 0,
       "signal_price": 60558.2734,
-      "result_price": 55777.3594,
+      "result_price": 55777.3555,
       "actual_return": -7.89,
       "indicators": {
         "rsi_filter": 0.0,
@@ -2399,7 +2399,7 @@
       "statement": "ChatGPT 인프라 언급",
       "outcome": 1,
       "signal_price": 20.6518,
-      "result_price": 24.0661,
+      "result_price": 24.066,
       "actual_return": 16.53,
       "indicators": {
         "rsi_filter": 1.0,
@@ -2570,7 +2570,7 @@
       "sentiment": "positive",
       "statement": "CES기조연설 AI칩",
       "outcome": 1,
-      "signal_price": 52.0189,
+      "signal_price": 52.0188,
       "result_price": 59.6047,
       "actual_return": 14.58,
       "indicators": {
@@ -2613,7 +2613,7 @@
       "sentiment": "positive",
       "statement": "GTC H200 발표",
       "outcome": 0,
-      "signal_price": 88.0627,
+      "signal_price": 88.0628,
       "result_price": 89.0553,
       "actual_return": 1.13,
       "indicators": {
@@ -2829,7 +2829,7 @@
       "statement": "GTC2025 Blackwell",
       "outcome": 0,
       "signal_price": 119.039,
-      "result_price": 107.9348,
+      "result_price": 107.9349,
       "actual_return": -9.33,
       "indicators": {
         "rsi_filter": 1.0,
@@ -2958,7 +2958,7 @@
       "statement": "FQ3FY26 사상최대매출 570억 서프라이즈",
       "outcome": 0,
       "signal_price": 185.7773,
-      "result_price": 182.6599,
+      "result_price": 182.66,
       "actual_return": -1.68,
       "indicators": {
         "rsi_filter": 1.0,
@@ -3559,8 +3559,8 @@
       "sentiment": "positive",
       "statement": "금리 5.25% 동결암시",
       "outcome": 1,
-      "signal_price": 311.0937,
-      "result_price": 324.6535,
+      "signal_price": 311.0936,
+      "result_price": 324.6536,
       "actual_return": 4.36,
       "indicators": {
         "rsi_filter": 1.0,
@@ -3774,7 +3774,7 @@
       "sentiment": "positive",
       "statement": "9월 인하 시사",
       "outcome": 0,
-      "signal_price": 536.7391,
+      "signal_price": 536.7392,
       "result_price": 529.8596,
       "actual_return": -1.28,
       "indicators": {
@@ -3817,7 +3817,7 @@
       "sentiment": "positive",
       "statement": "빅컷 0.5% 인하",
       "outcome": 0,
-      "signal_price": 547.0587,
+      "signal_price": 547.0586,
       "result_price": 556.0284,
       "actual_return": 1.64,
       "indicators": {
@@ -3860,8 +3860,8 @@
       "sentiment": "negative",
       "statement": "인하속도 조절",
       "outcome": 0,
-      "signal_price": 573.0554,
-      "result_price": 580.5448,
+      "signal_price": 573.0555,
+      "result_price": 580.5449,
       "actual_return": 1.31,
       "indicators": {
         "rsi_filter": 1.0,
@@ -3947,7 +3947,7 @@
       "statement": "스태그플레이션 경고",
       "outcome": 0,
       "signal_price": 556.2031,
-      "result_price": 555.3088,
+      "result_price": 555.3089,
       "actual_return": -0.16,
       "indicators": {
         "rsi_filter": 1.0,
@@ -4075,7 +4075,7 @@
       "sentiment": "positive",
       "statement": "GPT-4 발표",
       "outcome": 1,
-      "signal_price": 253.2394,
+      "signal_price": 253.2395,
       "result_price": 267.2614,
       "actual_return": 5.54,
       "indicators": {
@@ -4162,7 +4162,7 @@
       "statement": "Azure AI수요급증",
       "outcome": 0,
       "signal_price": 398.0291,
-      "result_price": 406.7816,
+      "result_price": 406.7815,
       "actual_return": 2.2,
       "indicators": {
         "rsi_filter": 1.0,
@@ -4205,7 +4205,7 @@
       "statement": "GPT-4o 발표",
       "outcome": 1,
       "signal_price": 405.0389,
-      "result_price": 422.0504,
+      "result_price": 422.0505,
       "actual_return": 4.2,
       "indicators": {
         "rsi_filter": 1.0,
@@ -4377,7 +4377,7 @@
       "statement": "GPT-4o 이미지 붐",
       "outcome": 0,
       "signal_price": 443.0728,
-      "result_price": 452.01,
+      "result_price": 452.0101,
       "actual_return": 2.02,
       "indicators": {
         "rsi_filter": 0.0,
@@ -4548,8 +4548,8 @@
       "sentiment": "negative",
       "statement": "애플매도 발표",
       "outcome": 1,
-      "signal_price": 179.6139,
-      "result_price": 189.0925,
+      "signal_price": 179.614,
+      "result_price": 189.0924,
       "actual_return": 5.28,
       "indicators": {
         "rsi_filter": 0.0,
@@ -4592,7 +4592,7 @@
       "statement": "애플 추가매도",
       "outcome": 0,
       "signal_price": 219.7137,
-      "result_price": 224.4405,
+      "result_price": 224.4406,
       "actual_return": 2.15,
       "indicators": {
         "rsi_filter": 1.0,
@@ -4763,7 +4763,7 @@
       "sentiment": "positive",
       "statement": "아이오와 압승",
       "outcome": 1,
-      "signal_price": 459.8805,
+      "signal_price": 459.8804,
       "result_price": 475.3348,
       "actual_return": 3.36,
       "indicators": {
@@ -4806,8 +4806,8 @@
       "sentiment": "positive",
       "statement": "암살시도 후 지지율↑",
       "outcome": 0,
-      "signal_price": 547.1853,
-      "result_price": 530.8438,
+      "signal_price": 547.1854,
+      "result_price": 530.8436,
       "actual_return": -2.99,
       "indicators": {
         "rsi_filter": 0.0,
@@ -4849,7 +4849,7 @@
       "sentiment": "positive",
       "statement": "대선 승리",
       "outcome": 0,
-      "signal_price": 577.7079,
+      "signal_price": 577.7081,
       "result_price": 577.1802,
       "actual_return": -0.09,
       "indicators": {
@@ -4892,7 +4892,7 @@
       "sentiment": "positive",
       "statement": "취임 + 행정명령",
       "outcome": 0,
-      "signal_price": 591.431,
+      "signal_price": 591.4309,
       "result_price": 590.1855,
       "actual_return": -0.21,
       "indicators": {
@@ -4978,7 +4978,7 @@
       "sentiment": "negative",
       "statement": "상호관세 발표",
       "outcome": 0,
-      "signal_price": 555.3089,
+      "signal_price": 555.3088,
       "result_price": 517.0829,
       "actual_return": -6.88,
       "indicators": {
@@ -5107,7 +5107,7 @@
       "sentiment": "positive",
       "statement": "FQ3 실적 iPhone 견조",
       "outcome": 0,
-      "signal_price": 188.2215,
+      "signal_price": 188.2216,
       "result_price": 171.5477,
       "actual_return": -8.86,
       "indicators": {
@@ -5194,7 +5194,7 @@
       "statement": "FQ1 실적 중국 부진",
       "outcome": 0,
       "signal_price": 184.4692,
-      "result_price": 181.7392,
+      "result_price": 181.7391,
       "actual_return": -1.48,
       "indicators": {
         "rsi_filter": 1.0,
@@ -5236,7 +5236,7 @@
       "sentiment": "positive",
       "statement": "FQ2 250B 자사주매입",
       "outcome": 1,
-      "signal_price": 171.0341,
+      "signal_price": 171.034,
       "result_price": 187.9047,
       "actual_return": 9.86,
       "indicators": {
@@ -5279,7 +5279,7 @@
       "sentiment": "positive",
       "statement": "WWDC AI 발표",
       "outcome": 1,
-      "signal_price": 191.1512,
+      "signal_price": 191.1513,
       "result_price": 206.9387,
       "actual_return": 8.26,
       "indicators": {
@@ -5322,8 +5322,8 @@
       "sentiment": "positive",
       "statement": "FQ3 서프라이즈",
       "outcome": 1,
-      "signal_price": 216.1339,
-      "result_price": 222.6865,
+      "signal_price": 216.134,
+      "result_price": 222.6866,
       "actual_return": 3.03,
       "indicators": {
         "rsi_filter": 1.0,
@@ -5366,7 +5366,7 @@
       "statement": "FQ1 실적발표",
       "outcome": 0,
       "signal_price": 235.6991,
-      "result_price": 239.8713,
+      "result_price": 239.8712,
       "actual_return": 1.77,
       "indicators": {
         "rsi_filter": 1.0,
@@ -5666,8 +5666,8 @@
       "sentiment": "positive",
       "statement": "FQ3 Azure AI 폭발",
       "outcome": 1,
-      "signal_price": 390.6669,
-      "result_price": 403.6684,
+      "signal_price": 390.667,
+      "result_price": 403.6683,
       "actual_return": 3.33,
       "indicators": {
         "rsi_filter": 1.0,
@@ -5752,7 +5752,7 @@
       "sentiment": "positive",
       "statement": "FQ2FY25 클라우드↑",
       "outcome": 0,
-      "signal_price": 435.4815,
+      "signal_price": 435.4816,
       "result_price": 402.707,
       "actual_return": -7.53,
       "indicators": {
@@ -5881,7 +5881,7 @@
       "sentiment": "positive",
       "statement": "Q1 광고회복",
       "outcome": 1,
-      "signal_price": 207.4134,
+      "signal_price": 207.4135,
       "result_price": 230.8688,
       "actual_return": 11.31,
       "indicators": {
@@ -5924,7 +5924,7 @@
       "sentiment": "positive",
       "statement": "Q2 실적서프라이즈",
       "outcome": 0,
-      "signal_price": 295.7376,
+      "signal_price": 295.7375,
       "result_price": 302.3145,
       "actual_return": 2.22,
       "indicators": {
@@ -6054,7 +6054,7 @@
       "statement": "Q3 실적서프라이즈",
       "outcome": 0,
       "signal_price": 587.9506,
-      "result_price": 576.2274,
+      "result_price": 576.2275,
       "actual_return": -1.99,
       "indicators": {
         "rsi_filter": 1.0,
@@ -6097,7 +6097,7 @@
       "statement": "AI 에이전트 공개",
       "outcome": 1,
       "signal_price": 672.6319,
-      "result_price": 721.243,
+      "result_price": 721.2431,
       "actual_return": 7.23,
       "indicators": {
         "rsi_filter": 0.0,
@@ -6355,7 +6355,7 @@
       "statement": "실적발표 EPS서프라이즈 +11.4%(자동수집)",
       "outcome": 1,
       "signal_price": 67.1697,
-      "result_price": 88.3066,
+      "result_price": 88.3067,
       "actual_return": 31.47,
       "indicators": {
         "rsi_filter": 1.0,
@@ -6828,7 +6828,7 @@
       "statement": "실적발표 EPS서프라이즈 -3.8%(자동수집)",
       "outcome": 0,
       "signal_price": 148.0627,
-      "result_price": 151.1303,
+      "result_price": 151.1302,
       "actual_return": 2.07,
       "indicators": {
         "rsi_filter": 0.0,
@@ -6913,7 +6913,7 @@
       "sentiment": "positive",
       "statement": "실적발표 EPS서프라이즈 +11.8%(자동수집)",
       "outcome": 1,
-      "signal_price": 389.0546,
+      "signal_price": 389.0547,
       "result_price": 490.5571,
       "actual_return": 26.09,
       "indicators": {
@@ -7042,8 +7042,8 @@
       "sentiment": "positive",
       "statement": "실적발표 EPS서프라이즈 +8.1%(자동수집)",
       "outcome": 0,
-      "signal_price": 507.2364,
-      "result_price": 514.4906,
+      "signal_price": 507.2363,
+      "result_price": 514.4905,
       "actual_return": 1.43,
       "indicators": {
         "rsi_filter": 0.0,
@@ -7085,7 +7085,7 @@
       "sentiment": "positive",
       "statement": "실적발표 EPS서프라이즈 +7.4%(자동수집)",
       "outcome": 1,
-      "signal_price": 389.9207,
+      "signal_price": 389.9206,
       "result_price": 446.8214,
       "actual_return": 14.59,
       "indicators": {
@@ -7172,7 +7172,7 @@
       "statement": "실적발표 EPS서프라이즈 +12.8%(자동수집)",
       "outcome": 1,
       "signal_price": 322.343,
-      "result_price": 351.5998,
+      "result_price": 351.5999,
       "actual_return": 9.08,
       "indicators": {
         "rsi_filter": 0.0,
@@ -7215,7 +7215,7 @@
       "statement": "실적발표 EPS서프라이즈 +0.2%(자동수집)",
       "outcome": 1,
       "signal_price": 234.4451,
-      "result_price": 259.1642,
+      "result_price": 259.1643,
       "actual_return": 10.54,
       "indicators": {
         "rsi_filter": 1.0,
@@ -7472,7 +7472,7 @@
       "sentiment": "positive",
       "statement": "실적발표 EPS서프라이즈 +21.0%(자동수집)",
       "outcome": 1,
-      "signal_price": 692.3924,
+      "signal_price": 692.3925,
       "result_price": 776.9185,
       "actual_return": 12.21,
       "indicators": {
@@ -7516,7 +7516,7 @@
       "statement": "실적발표 EPS서프라이즈 +23.1%(자동수집)",
       "outcome": 1,
       "signal_price": 546.3546,
-      "result_price": 656.1828,
+      "result_price": 656.1829,
       "actual_return": 20.1,
       "indicators": {
         "rsi_filter": 1.0,
@@ -7558,7 +7558,7 @@
       "sentiment": "positive",
       "statement": "실적발표 EPS서프라이즈 +8.4%(자동수집)",
       "outcome": 1,
-      "signal_price": 471.2919,
+      "signal_price": 471.2918,
       "result_price": 522.835,
       "actual_return": 10.94,
       "indicators": {
@@ -7645,7 +7645,7 @@
       "statement": "실적발표 EPS서프라이즈 +20.9%(자동수집)",
       "outcome": 1,
       "signal_price": 296.6884,
-      "result_price": 316.7463,
+      "result_price": 316.7462,
       "actual_return": 6.76,
       "indicators": {
         "rsi_filter": 1.0,
