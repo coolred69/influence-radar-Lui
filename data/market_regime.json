@@ -1,28 +1,28 @@
 {
-  "detected_at": "2026-12-15T15:50:59.481169",
+  "detected_at": "2026-12-16T09:39:41.058324",
   "us": {
-    "regime": "BEAR",
-    "confidence": 0.55,
+    "regime": "SIDEWAYS",
+    "confidence": 0.65,
     "scores": {
       "BULL": 0.0,
-      "BEAR": 0.55,
+      "BEAR": 0.35,
       "VOLATILE": 0.0,
-      "SIDEWAYS": 0.45
+      "SIDEWAYS": 0.65
     },
     "metrics": {
-      "price": 695.3,
-      "ma50": 745.88,
+      "price": NaN,
+      "ma50": NaN,
       "ma200": NaN,
-      "vol_20d_ann": 27.3,
+      "vol_20d_ann": 27.9,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -7.55,
+      "ret_30d_pct": NaN,
       "above_ma200": false,
       "golden_cross": false
     },
     "thresholds": {
-      "buy": 0.8,
-      "watch": 0.65
+      "buy": 0.7,
+      "watch": 0.55
     }
   },
   "kr": {
@@ -35,13 +35,13 @@
       "SIDEWAYS": 0.45
     },
     "metrics": {
-      "price": 77510.0,
-      "ma50": 85770.96,
+      "price": 78300.0,
+      "ma50": 85125.21,
       "ma200": NaN,
-      "vol_20d_ann": 62.7,
+      "vol_20d_ann": 62.4,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": -13.23,
+      "ret_30d_pct": -12.72,
       "above_ma200": false,
       "golden_cross": false
     },
