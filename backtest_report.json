@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20T02:57:20.813607",
-  "period": "2023-01-24 to 2026-11-17",
+  "timestamp": "2026-12-21T03:16:33.204331",
+  "period": "2023-02-01 to 2026-11-17",
   "results": {
-    "total_signals": 178,
-    "correct_predictions": 61,
-    "accuracy": 34.27,
-    "avg_return": 1.55,
+    "total_signals": 171,
+    "correct_predictions": 55,
+    "accuracy": 32.16,
+    "avg_return": 0.9,
     "by_person": {
       "이재용": {
         "total": 14,
@@ -50,16 +50,16 @@
         "avg_return": 0.55
       },
       "Jensen Huang": {
-        "total": 20,
-        "hits": 7,
-        "accuracy_pct": 35.0,
-        "avg_return": 3.75
+        "total": 19,
+        "hits": 6,
+        "accuracy_pct": 31.6,
+        "avg_return": 2.29
       },
       "Elon Musk": {
-        "total": 17,
-        "hits": 6,
-        "accuracy_pct": 35.3,
-        "avg_return": 1.79
+        "total": 16,
+        "hits": 5,
+        "accuracy_pct": 31.2,
+        "avg_return": -0.55
       },
       "Jerome Powell": {
         "total": 13,
@@ -86,22 +86,22 @@
         "avg_return": -1.82
       },
       "Tim Cook": {
-        "total": 17,
+        "total": 16,
         "hits": 8,
-        "accuracy_pct": 47.1,
-        "avg_return": 2.83
+        "accuracy_pct": 50.0,
+        "avg_return": 2.88
       },
       "Satya Nadella": {
-        "total": 16,
-        "hits": 6,
-        "accuracy_pct": 37.5,
-        "avg_return": 1.84
+        "total": 14,
+        "hits": 4,
+        "accuracy_pct": 28.6,
+        "avg_return": 0.7
       },
       "Mark Zuckerberg": {
-        "total": 17,
-        "hits": 9,
-        "accuracy_pct": 52.9,
-        "avg_return": 5.09
+        "total": 15,
+        "hits": 7,
+        "accuracy_pct": 46.7,
+        "avg_return": 3.81
       }
     },
     "by_sector": {
@@ -130,16 +130,16 @@
         "avg_return": -4.46
       },
       "AI/GPU": {
-        "total": 22,
-        "hits": 8,
-        "accuracy_pct": 36.4,
-        "avg_return": 3.36
+        "total": 21,
+        "hits": 7,
+        "accuracy_pct": 33.3,
+        "avg_return": 2.02
       },
       "EV/Auto": {
-        "total": 17,
-        "hits": 6,
-        "accuracy_pct": 35.3,
-        "avg_return": 1.79
+        "total": 16,
+        "hits": 5,
+        "accuracy_pct": 31.2,
+        "avg_return": -0.55
       },
       "Macro/Rates": {
         "total": 13,
@@ -148,10 +148,10 @@
         "avg_return": 1.24
       },
       "Cloud/AI": {
-        "total": 22,
-        "hits": 8,
-        "accuracy_pct": 36.4,
-        "avg_return": 1.8
+        "total": 20,
+        "hits": 6,
+        "accuracy_pct": 30.0,
+        "avg_return": 0.99
       },
       "Finance": {
         "total": 4,
@@ -172,20 +172,20 @@
         "avg_return": -1.82
       },
       "Tech": {
-        "total": 17,
+        "total": 16,
         "hits": 8,
-        "accuracy_pct": 47.1,
-        "avg_return": 2.83
+        "accuracy_pct": 50.0,
+        "avg_return": 2.88
       },
       "Social/AI": {
-        "total": 17,
-        "hits": 9,
-        "accuracy_pct": 52.9,
-        "avg_return": 5.09
+        "total": 15,
+        "hits": 7,
+        "accuracy_pct": 46.7,
+        "avg_return": 3.81
       }
     },
-    "max_return": 39.37,
+    "max_return": 35.05,
     "min_return": -18.98,
-    "positive_return_rate": 50.56
+    "positive_return_rate": 48.54
   }
 }
