@@ -1,17 +1,22 @@
 {
-  "generated_at": "2026-12-24T06:46:02Z",
+  "generated_at": "2026-12-25T06:59:16Z",
   "universe_size": 815,
   "excluded_count": 6,
-  "flagged_count": 42,
-  "clean_count": 767,
+  "flagged_count": 41,
+  "clean_count": 768,
   "results": [
     {
       "ticker": "123010",
       "name": "MSDI",
       "market_cap_eok": 557,
-      "risk_score": -275,
+      "risk_score": -250,
       "excluded": false,
       "flags": [
+        {
+          "tier": "HIGH",
+          "report": "주요사항보고서(전환사채권발행결정)",
+          "date": "20261224"
+        },
         {
           "tier": "HIGH",
           "report": "주요사항보고서(전환사채권발행결정)",
@@ -41,16 +46,6 @@
           "tier": "HIGH",
           "report": "주요사항보고서(전환사채권발행결정)",
           "date": "20261211"
-        },
-        {
-          "tier": "HIGH",
-          "report": "주요사항보고서(유상증자결정)",
-          "date": "20261210"
-        },
-        {
-          "tier": "HIGH",
-          "report": "주요사항보고서(전환사채권발행결정)",
-          "date": "20261210"
         },
         {
           "tier": "HIGH",
@@ -210,6 +205,25 @@
       ]
     },
     {
+      "ticker": "282720",
+      "name": "금양그린파워",
+      "market_cap_eok": 1056,
+      "risk_score": -50,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "HIGH",
+          "report": "최대주주변경을수반하는주식담보제공계약체결              ",
+          "date": "20261222"
+        },
+        {
+          "tier": "HIGH",
+          "report": "최대주주변경을수반하는주식담보제공계약체결              ",
+          "date": "20261221"
+        }
+      ]
+    },
+    {
       "ticker": "061250",
       "name": "화일약품",
       "market_cap_eok": 512,
@@ -225,30 +239,6 @@
           "tier": "HIGH",
           "report": "최대주주변경을수반하는주식양수도계약체결              ",
           "date": "20261217"
-        }
-      ]
-    },
-    {
-      "ticker": "282720",
-      "name": "금양그린파워",
-      "market_cap_eok": 1056,
-      "risk_score": -45,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "HIGH",
-          "report": "최대주주변경을수반하는주식담보제공계약체결              ",
-          "date": "20261222"
-        },
-        {
-          "tier": "HIGH",
-          "report": "최대주주변경을수반하는주식담보제공계약체결              ",
-          "date": "20261221"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
         }
       ]
     },
@@ -277,20 +267,6 @@
           "tier": "HIGH",
           "report": "주요사항보고서(전환사채권발행결정)",
           "date": "20261215"
-        }
-      ]
-    },
-    {
-      "ticker": "114810",
-      "name": "한솔아이원스",
-      "market_cap_eok": 2218,
-      "risk_score": -25,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "HIGH",
-          "report": "주요사항보고서(유상증자결정)",
-          "date": "20261210"
         }
       ]
     },
@@ -421,6 +397,20 @@
       ]
     },
     {
+      "ticker": "166480",
+      "name": "코아스템켐온",
+      "market_cap_eok": 713,
+      "risk_score": -25,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "HIGH",
+          "report": "최대주주변경을수반하는주식담보제공계약체결              ",
+          "date": "20261224"
+        }
+      ]
+    },
+    {
       "ticker": "082210",
       "name": "옵트론텍",
       "market_cap_eok": 675,
@@ -529,34 +519,6 @@
       ]
     },
     {
-      "ticker": "405100",
-      "name": "큐알티",
-      "market_cap_eok": 1768,
-      "risk_score": -8,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "MEDIUM",
-          "report": "타인에대한채무보증결정              ",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
-      "ticker": "122990",
-      "name": "와이솔",
-      "market_cap_eok": 1765,
-      "risk_score": -8,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "MEDIUM",
-          "report": "타인에대한채무보증결정              ",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
       "ticker": "071280",
       "name": "로체시스템즈",
       "market_cap_eok": 1401,
@@ -641,16 +603,16 @@
       ]
     },
     {
-      "ticker": "091120",
-      "name": "이엠텍",
-      "market_cap_eok": 953,
+      "ticker": "039340",
+      "name": "한국경제TV",
+      "market_cap_eok": 1040,
       "risk_score": -8,
       "excluded": false,
       "flags": [
         {
           "tier": "MEDIUM",
-          "report": "타인에대한채무보증결정              ",
-          "date": "20261210"
+          "report": "금전대여결정              ",
+          "date": "20261224"
         }
       ]
     },
@@ -707,6 +669,20 @@
           "tier": "MEDIUM",
           "report": "타인에대한채무보증결정              ",
           "date": "20261223"
+        }
+      ]
+    },
+    {
+      "ticker": "214270",
+      "name": "FSN",
+      "market_cap_eok": 525,
+      "risk_score": -8,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "MEDIUM",
+          "report": "타인에대한채무보증결정              ",
+          "date": "20261224"
         }
       ]
     },
@@ -802,6 +778,14 @@
     {
       "ticker": "199800",
       "name": "툴젠",
+      "market_cap_eok": 2908,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
+      "ticker": "452430",
+      "name": "사피엔반도체",
       "market_cap_eok": 2908,
       "risk_score": 0,
       "excluded": false,
@@ -1299,6 +1283,14 @@
       "ticker": "025900",
       "name": "동화기업",
       "market_cap_eok": 2227,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
+      "ticker": "114810",
+      "name": "한솔아이원스",
+      "market_cap_eok": 2218,
       "risk_score": 0,
       "excluded": false,
       "flags": []
@@ -1848,6 +1840,14 @@
       "flags": []
     },
     {
+      "ticker": "405100",
+      "name": "큐알티",
+      "market_cap_eok": 1768,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
       "ticker": "256840",
       "name": "한국비엔씨",
       "market_cap_eok": 1768,
@@ -1858,6 +1858,14 @@
     {
       "ticker": "194700",
       "name": "노바렉스",
+      "market_cap_eok": 1765,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
+      "ticker": "122990",
+      "name": "와이솔",
       "market_cap_eok": 1765,
       "risk_score": 0,
       "excluded": false,
@@ -2864,14 +2872,6 @@
       "flags": []
     },
     {
-      "ticker": "052460",
-      "name": "아이크래프트",
-      "market_cap_eok": 1270,
-      "risk_score": 0,
-      "excluded": false,
-      "flags": []
-    },
-    {
       "ticker": "032940",
       "name": "원익",
       "market_cap_eok": 1268,
@@ -3496,14 +3496,6 @@
       "flags": []
     },
     {
-      "ticker": "039340",
-      "name": "한국경제TV",
-      "market_cap_eok": 1040,
-      "risk_score": 0,
-      "excluded": false,
-      "flags": []
-    },
-    {
       "ticker": "453450",
       "name": "그리드위즈",
       "market_cap_eok": 1039,
@@ -3680,6 +3672,14 @@
       "flags": []
     },
     {
+      "ticker": "051360",
+      "name": "토비스",
+      "market_cap_eok": 996,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
       "ticker": "010280",
       "name": "아이티센엔텍",
       "market_cap_eok": 995,
@@ -3768,14 +3768,6 @@
       "flags": []
     },
     {
-      "ticker": "396470",
-      "name": "워트",
-      "market_cap_eok": 970,
-      "risk_score": 0,
-      "excluded": false,
-      "flags": []
-    },
-    {
       "ticker": "086980",
       "name": "쇼박스",
       "market_cap_eok": 970,
@@ -3787,6 +3779,14 @@
       "ticker": "498150",
       "name": "엠비디",
       "market_cap_eok": 962,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
+      "ticker": "091120",
+      "name": "이엠텍",
+      "market_cap_eok": 953,
       "risk_score": 0,
       "excluded": false,
       "flags": []
@@ -4856,14 +4856,6 @@
       "flags": []
     },
     {
-      "ticker": "166480",
-      "name": "코아스템켐온",
-      "market_cap_eok": 713,
-      "risk_score": 0,
-      "excluded": false,
-      "flags": []
-    },
-    {
       "ticker": "170030",
       "name": "현대공업",
       "market_cap_eok": 709,
@@ -5408,6 +5400,14 @@
       "flags": []
     },
     {
+      "ticker": "040910",
+      "name": "아이씨디",
+      "market_cap_eok": 636,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
       "ticker": "347000",
       "name": "센코",
       "market_cap_eok": 634,
@@ -5776,6 +5776,14 @@
       "flags": []
     },
     {
+      "ticker": "045340",
+      "name": "토탈소프트",
+      "market_cap_eok": 585,
+      "risk_score": 0,
+      "excluded": false,
+      "flags": []
+    },
+    {
       "ticker": "096350",
       "name": "대창솔루션",
       "market_cap_eok": 583,
@@ -6112,14 +6120,6 @@
       "flags": []
     },
     {
-      "ticker": "214270",
-      "name": "FSN",
-      "market_cap_eok": 525,
-      "risk_score": 0,
-      "excluded": false,
-      "flags": []
-    },
-    {
       "ticker": "038010",
       "name": "제일테크노스",
       "market_cap_eok": 525,
@@ -6360,20 +6360,6 @@
       ]
     },
     {
-      "ticker": "452430",
-      "name": "사피엔반도체",
-      "market_cap_eok": 2908,
-      "risk_score": 5,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
       "ticker": "488900",
       "name": "비츠로넥스텍",
       "market_cap_eok": 2721,
@@ -6523,7 +6509,7 @@
         {
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
+          "date": "20261224"
         }
       ]
     },
@@ -6566,6 +6552,34 @@
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결(자율공시)              ",
           "date": "20261217"
+        }
+      ]
+    },
+    {
+      "ticker": "474610",
+      "name": "RF시스템즈",
+      "market_cap_eok": 1316,
+      "risk_score": 5,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261223"
+        }
+      ]
+    },
+    {
+      "ticker": "052460",
+      "name": "아이크래프트",
+      "market_cap_eok": 1270,
+      "risk_score": 5,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261224"
         }
       ]
     },
@@ -6626,20 +6640,6 @@
       ]
     },
     {
-      "ticker": "051360",
-      "name": "토비스",
-      "market_cap_eok": 996,
-      "risk_score": 5,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "주요사항보고서(자기주식취득결정)",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
       "ticker": "381620",
       "name": "제닉스로보틱스",
       "market_cap_eok": 912,
@@ -6678,20 +6678,6 @@
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
           "date": "20261216"
-        }
-      ]
-    },
-    {
-      "ticker": "011370",
-      "name": "서한",
-      "market_cap_eok": 824,
-      "risk_score": 5,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261218"
         }
       ]
     },
@@ -6864,20 +6850,6 @@
       ]
     },
     {
-      "ticker": "040910",
-      "name": "아이씨디",
-      "market_cap_eok": 636,
-      "risk_score": 5,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
       "ticker": "347860",
       "name": "알체라",
       "market_cap_eok": 623,
@@ -6930,20 +6902,6 @@
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
           "date": "20261214"
-        }
-      ]
-    },
-    {
-      "ticker": "045340",
-      "name": "토탈소프트",
-      "market_cap_eok": 585,
-      "risk_score": 5,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
         }
       ]
     },
@@ -7127,25 +7085,6 @@
       ]
     },
     {
-      "ticker": "255220",
-      "name": "SG",
-      "market_cap_eok": 1393,
-      "risk_score": 10,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261215"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261214"
-        }
-      ]
-    },
-    {
       "ticker": "187870",
       "name": "디바이스",
       "market_cap_eok": 1388,
@@ -7165,21 +7104,40 @@
       ]
     },
     {
-      "ticker": "474610",
-      "name": "RF시스템즈",
-      "market_cap_eok": 1316,
+      "ticker": "396470",
+      "name": "워트",
+      "market_cap_eok": 970,
       "risk_score": 10,
       "excluded": false,
       "flags": [
         {
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261223"
+          "date": "20261224"
         },
         {
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
+          "date": "20261224"
+        }
+      ]
+    },
+    {
+      "ticker": "011370",
+      "name": "서한",
+      "market_cap_eok": 824,
+      "risk_score": 10,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261224"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261218"
         }
       ]
     },
@@ -7218,6 +7176,54 @@
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
           "date": "20261222"
+        }
+      ]
+    },
+    {
+      "ticker": "013120",
+      "name": "동원개발",
+      "market_cap_eok": 1948,
+      "risk_score": 15,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261223"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261222"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261218"
+        }
+      ]
+    },
+    {
+      "ticker": "255220",
+      "name": "SG",
+      "market_cap_eok": 1393,
+      "risk_score": 15,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261224"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261215"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261214"
         }
       ]
     },
@@ -7294,35 +7300,6 @@
       ]
     },
     {
-      "ticker": "013120",
-      "name": "동원개발",
-      "market_cap_eok": 1948,
-      "risk_score": 20,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261223"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261222"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261218"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결(자율공시)              ",
-          "date": "20261210"
-        }
-      ]
-    },
-    {
       "ticker": "900300",
       "name": "오가닉티코스메틱",
       "market_cap_eok": 867,
@@ -7381,6 +7358,35 @@
       ]
     },
     {
+      "ticker": "277880",
+      "name": "티에스아이",
+      "market_cap_eok": 529,
+      "risk_score": 20,
+      "excluded": false,
+      "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261224"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261222"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261217"
+        },
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261215"
+        }
+      ]
+    },
+    {
       "ticker": "011560",
       "name": "세보엠이씨",
       "market_cap_eok": 2239,
@@ -7418,9 +7424,14 @@
       "ticker": "021320",
       "name": "KCC건설",
       "market_cap_eok": 1198,
-      "risk_score": 25,
+      "risk_score": 30,
       "excluded": false,
       "flags": [
+        {
+          "tier": "POSITIVE",
+          "report": "단일판매ㆍ공급계약체결              ",
+          "date": "20261224"
+        },
         {
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결(자율공시)              ",
@@ -7445,45 +7456,6 @@
           "tier": "POSITIVE",
           "report": "단일판매ㆍ공급계약체결              ",
           "date": "20261214"
-        }
-      ]
-    },
-    {
-      "ticker": "277880",
-      "name": "티에스아이",
-      "market_cap_eok": 529,
-      "risk_score": 30,
-      "excluded": false,
-      "flags": [
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261224"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261222"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261217"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261215"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
-        },
-        {
-          "tier": "POSITIVE",
-          "report": "단일판매ㆍ공급계약체결              ",
-          "date": "20261210"
         }
       ]
     },
