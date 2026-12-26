@@ -1,53 +1,53 @@
 {
-  "validated_at": "2026-12-19T21:46:39.726135",
-  "event_count": 178,
+  "validated_at": "2026-12-26T22:30:41.409401",
+  "event_count": 171,
   "weight_count": 7,
   "status": "OVERFIT",
   "warnings": [
     "통계적 유의성 없음 (p=1.000) — 지표가 노이즈일 수 있음",
-    "검증 AUC 낮음 (0.3319) — 일반화 성능 부족"
+    "검증 AUC 낮음 (0.3224) — 일반화 성능 부족"
   ],
   "walk_forward": {
-    "avg_test_auc": 0.3319,
-    "avg_degradation": -0.1123,
+    "avg_test_auc": 0.3224,
+    "avg_degradation": -0.1112,
     "folds": [
       {
         "fold": 1,
-        "train_size": 44,
-        "test_size": 44,
-        "train_auc": 0.1853,
-        "test_auc": 0.2714,
-        "degradation": -0.0861,
+        "train_size": 42,
+        "test_size": 42,
+        "train_auc": 0.1803,
+        "test_auc": 0.2494,
+        "degradation": -0.0691,
         "overfit_flag": false
       },
       {
         "fold": 2,
-        "train_size": 88,
-        "test_size": 44,
-        "train_auc": 0.2252,
-        "test_auc": 0.292,
-        "degradation": -0.0668,
+        "train_size": 84,
+        "test_size": 42,
+        "train_auc": 0.2179,
+        "test_auc": 0.275,
+        "degradation": -0.0571,
         "overfit_flag": false
       },
       {
         "fold": 3,
-        "train_size": 132,
-        "test_size": 44,
-        "train_auc": 0.2483,
-        "test_auc": 0.4323,
-        "degradation": -0.184,
+        "train_size": 126,
+        "test_size": 42,
+        "train_auc": 0.2354,
+        "test_auc": 0.4428,
+        "degradation": -0.2074,
         "overfit_flag": false
       }
     ]
   },
   "monte_carlo": {
-    "real_auc": 0.2881,
-    "perm_mean": 0.5054,
-    "perm_std": 0.0436,
+    "real_auc": 0.2735,
+    "perm_mean": 0.5028,
+    "perm_std": 0.0437,
     "p_value": 1.0,
-    "z_score": -4.99,
+    "z_score": -5.25,
     "significant": false
   },
-  "verdict": "과적합 경보: 통계적 유의성 없음 (p=1.000) — 지표가 노이즈일 수 있음; 검증 AUC 낮음 (0.3319) — 일반화 성능 부족",
+  "verdict": "과적합 경보: 통계적 유의성 없음 (p=1.000) — 지표가 노이즈일 수 있음; 검증 AUC 낮음 (0.3224) — 일반화 성능 부족",
   "recommendation": "① 지표 수 축소 (현재 상위 6개만 유지)  ② 정규화 강화  ③ 훈련 데이터 증가 후 재진화 권고"
 }
