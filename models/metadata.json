@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-25T03:57:25.789315",
+  "trained_at": "2026-12-26T03:55:41.607529",
   "feature_names": [
     "rsi_filter",
     "rsi_raw_norm",
