@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-20T03:21:39Z",
+  "generated_at": "2026-12-27T03:57:32Z",
   "methodology": "fundamental_score = 0.4*(Piotroski/9*100) + 0.3*(clip(AltmanZ,0,10)/10*100) + 0.3*(clip(upside%,-20,50) 정규화)",
   "results": [
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
-      "piotroski": 6,
-      "piotroski_detail": {
-        "roa_positive": true,
-        "cfo_positive": true,
-        "roa_improved": false,
-        "cfo_over_ni": true,
-        "leverage_decreased": false,
-        "liquidity_improved": true,
-        "no_new_shares": true,
-        "gross_margin_improved": true,
-        "asset_turnover_improved": false
-      },
-      "altman_z": 13.96,
-      "upside_pct": 42.3,
-      "roa_pct": 22.2,
-      "market_cap_usd": 3429161904580.9995,
-      "fundamental_score": 83.4
-    },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
@@ -38,11 +17,32 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": true
       },
-      "altman_z": 37.26,
-      "upside_pct": 29.0,
+      "altman_z": 35.02,
+      "upside_pct": 37.5,
       "roa_pct": 5.55,
-      "market_cap_usd": 841103755600,
-      "fundamental_score": 82.1
+      "market_cap_usd": 789047299000,
+      "fundamental_score": 85.8
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "piotroski": 6,
+      "piotroski_detail": {
+        "roa_positive": true,
+        "cfo_positive": true,
+        "roa_improved": false,
+        "cfo_over_ni": true,
+        "leverage_decreased": false,
+        "liquidity_improved": true,
+        "no_new_shares": true,
+        "gross_margin_improved": true,
+        "asset_turnover_improved": false
+      },
+      "altman_z": 14.39,
+      "upside_pct": 35.7,
+      "roa_pct": 22.2,
+      "market_cap_usd": 3558311921142,
+      "fundamental_score": 80.5
     },
     {
       "ticker": "AAPL",
@@ -59,11 +59,11 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": true
       },
-      "altman_z": 12.61,
-      "upside_pct": 0.8,
+      "altman_z": 12.85,
+      "upside_pct": -0.6,
       "roa_pct": 32.67,
-      "market_cap_usd": 4908395872000,
-      "fundamental_score": 78.9
+      "market_cap_usd": 5023345574000,
+      "fundamental_score": 78.3
     },
     {
       "ticker": "NVDA",
@@ -80,10 +80,10 @@
         "gross_margin_improved": false,
         "asset_turnover_improved": false
       },
-      "altman_z": 45.92,
-      "upside_pct": 74.3,
+      "altman_z": 46.09,
+      "upside_pct": 65.2,
       "roa_pct": 58.06,
-      "market_cap_usd": 3389280000000,
+      "market_cap_usd": 3403920000000,
       "fundamental_score": 77.8
     },
     {
@@ -101,11 +101,11 @@
         "gross_margin_improved": false,
         "asset_turnover_improved": false
       },
-      "altman_z": 8.22,
-      "upside_pct": 36.7,
+      "altman_z": 8.42,
+      "upside_pct": 32.4,
       "roa_pct": 17.64,
-      "market_cap_usd": 3357751808500,
-      "fundamental_score": 71.2
+      "market_cap_usd": 3465283039700,
+      "fundamental_score": 69.9
     },
     {
       "ticker": "AMZN",
@@ -122,32 +122,11 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": false
       },
-      "altman_z": 5.94,
-      "upside_pct": 24.0,
+      "altman_z": 6.09,
+      "upside_pct": 19.8,
       "roa_pct": 9.49,
-      "market_cap_usd": 2858767378000,
-      "fundamental_score": 67.8
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "piotroski": 5,
-      "piotroski_detail": {
-        "roa_positive": true,
-        "cfo_positive": true,
-        "roa_improved": false,
-        "cfo_over_ni": true,
-        "leverage_decreased": false,
-        "liquidity_improved": false,
-        "no_new_shares": true,
-        "gross_margin_improved": true,
-        "asset_turnover_improved": false
-      },
-      "altman_z": 9.35,
-      "upside_pct": 17.5,
-      "roa_pct": 16.52,
-      "market_cap_usd": 1821219643112,
-      "fundamental_score": 66.3
+      "market_cap_usd": 2965060151000,
+      "fundamental_score": 66.4
     },
     {
       "ticker": "TSLA",
@@ -164,11 +143,32 @@
         "gross_margin_improved": true,
         "asset_turnover_improved": false
       },
-      "altman_z": 18.52,
-      "upside_pct": 12.4,
+      "altman_z": 18.53,
+      "upside_pct": 12.6,
       "roa_pct": 2.8,
-      "market_cap_usd": 1554738282900,
-      "fundamental_score": 66.1
+      "market_cap_usd": 1555489306910,
+      "fundamental_score": 66.2
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "piotroski": 5,
+      "piotroski_detail": {
+        "roa_positive": true,
+        "cfo_positive": true,
+        "roa_improved": false,
+        "cfo_over_ni": true,
+        "leverage_decreased": false,
+        "liquidity_improved": false,
+        "no_new_shares": true,
+        "gross_margin_improved": true,
+        "asset_turnover_improved": false
+      },
+      "altman_z": 9.6,
+      "upside_pct": 12.3,
+      "roa_pct": 16.52,
+      "market_cap_usd": 1883668616923,
+      "fundamental_score": 64.9
     }
   ]
 }
