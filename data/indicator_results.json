@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:49:42.671522",
+  "generated_at": "2026-12-27T06:46:08.650079",
   "version": "v2",
-  "generation": 148,
-  "coordinate_sig": "IR-COORD-G148-C180B547-AUC72-S4",
+  "generation": 153,
+  "coordinate_sig": "IR-COORD-G153-C180B547-AUC72-S4",
   "active_indicators": [
     "cross_val",
     "hit_rate",
@@ -13,22 +13,22 @@
     "vol_price_divergence"
   ],
   "indicator_labels": {
-    "support_proximity": "지지선 근접도",
-    "vol_price_divergence": "가격-거래량 다이버전스",
     "pre_run_inv": "사전 모멘텀(역)",
-    "momentum_10d": "10일 모멘텀",
+    "vol_price_divergence": "가격-거래량 다이버전스",
     "market_rel_strength": "시장대비 상대강도",
     "cross_val": "다중 검증 점수",
-    "hit_rate": "인물 과거 적중률"
+    "hit_rate": "인물 과거 적중률",
+    "momentum_10d": "10일 모멘텀",
+    "support_proximity": "지지선 근접도"
   },
   "univariate_auc": {
-    "support_proximity": 0.4984,
-    "vol_price_divergence": 0.5201,
     "pre_run_inv": 0.4837,
-    "momentum_10d": 0.5208,
+    "vol_price_divergence": 0.5201,
     "market_rel_strength": 0.5461,
     "cross_val": 0.5909,
-    "hit_rate": 0.6912
+    "hit_rate": 0.6912,
+    "momentum_10d": 0.5208,
+    "support_proximity": 0.4984
   },
   "optimal_weights": {
     "cross_val": 0.1132,
@@ -2663,6 +2663,76 @@
       "accuracy": 59.32,
       "sharpe": 0.5969,
       "coordinate_sig": "IR-COORD-G148-C180B547-AUC72-S4"
+    },
+    {
+      "generation": 149,
+      "timestamp": "2026-12-27T06:43:49.277075",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.7527,
+      "test_auc": 0.5983,
+      "overfit_gap": 0.1544,
+      "accuracy": 60.0,
+      "sharpe": 0.6124,
+      "coordinate_sig": "IR-COORD-G149-07B61CFA-AUC72-S4"
+    },
+    {
+      "generation": 150,
+      "timestamp": "2026-12-27T06:44:24.204453",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.7543,
+      "test_auc": 0.641,
+      "overfit_gap": 0.1133,
+      "accuracy": 59.32,
+      "sharpe": 0.5969,
+      "coordinate_sig": "IR-COORD-G150-C180B547-AUC72-S4"
+    },
+    {
+      "generation": 151,
+      "timestamp": "2026-12-27T06:44:59.142660",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.7543,
+      "test_auc": 0.641,
+      "overfit_gap": 0.1133,
+      "accuracy": 59.32,
+      "sharpe": 0.5969,
+      "coordinate_sig": "IR-COORD-G151-C180B547-AUC72-S4"
+    },
+    {
+      "generation": 152,
+      "timestamp": "2026-12-27T06:45:33.994432",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.7543,
+      "test_auc": 0.641,
+      "overfit_gap": 0.1133,
+      "accuracy": 59.32,
+      "sharpe": 0.5969,
+      "coordinate_sig": "IR-COORD-G152-C180B547-AUC72-S4"
+    },
+    {
+      "generation": 153,
+      "timestamp": "2026-12-27T06:46:08.650070",
+      "active_count": 7,
+      "dropped": [],
+      "removed_by_contribution": [],
+      "added": [],
+      "train_auc": 0.7543,
+      "test_auc": 0.641,
+      "overfit_gap": 0.1133,
+      "accuracy": 59.32,
+      "sharpe": 0.5969,
+      "coordinate_sig": "IR-COORD-G153-C180B547-AUC72-S4"
     }
   ],
   "data_stats": {
