@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:30:51Z (자동 생성)",
+  "generated_at": "2026-12-28T03:02:04Z (자동 생성)",
   "methodology": {
     "US": "fundamental_score = 0.4*(Piotroski/9*100) + 0.3*(clip(AltmanZ,0,10)/10*100) + 0.3*(clip(목표주가업사이드%,-20,50) 정규화); final_score = 0.5*fundamental + 0.5*기술점수(보정)",
     "KR": "fundamental_score = 0.5*(Piotroski/9*100) + 0.5*(clip(AltmanZ,0,10)/10*100) — 애널리스트 목표주가 불가능(DART 미제공)으로 제외; final_score = 0.5*fundamental + 0.5*기술점수(보정)",
@@ -12,52 +12,52 @@
       "ticker": "GOOGL",
       "name": "Alphabet",
       "piotroski": 6,
-      "altman_z": 13.96,
-      "upside_pct": 42.3,
-      "fundamental_score": 83.4,
+      "altman_z": 14.39,
+      "upside_pct": 35.7,
+      "fundamental_score": 80.5,
       "tech_score": 46.5,
-      "final_score": 65.0
+      "final_score": 63.5
     },
     {
       "market": "US",
       "ticker": "AAPL",
       "name": "Apple",
       "piotroski": 9,
-      "altman_z": 12.61,
-      "upside_pct": 0.8,
-      "fundamental_score": 78.9,
+      "altman_z": 12.85,
+      "upside_pct": -0.6,
+      "fundamental_score": 78.3,
       "tech_score": 42.7,
-      "final_score": 60.8
+      "final_score": 60.5
     },
     {
       "market": "US",
       "ticker": "AMD",
       "name": "AMD",
       "piotroski": 7,
-      "altman_z": 37.26,
-      "upside_pct": 29.0,
-      "fundamental_score": 82.1,
+      "altman_z": 35.02,
+      "upside_pct": 37.5,
+      "fundamental_score": 85.8,
       "tech_score": 35.1,
-      "final_score": 58.6
+      "final_score": 60.5
     },
     {
       "market": "US",
       "ticker": "AMZN",
       "name": "Amazon",
       "piotroski": 7,
-      "altman_z": 5.94,
-      "upside_pct": 24.0,
-      "fundamental_score": 67.8,
+      "altman_z": 6.09,
+      "upside_pct": 19.8,
+      "fundamental_score": 66.4,
       "tech_score": 48.0,
-      "final_score": 57.9
+      "final_score": 57.2
     },
     {
       "market": "US",
       "ticker": "NVDA",
       "name": "NVIDIA",
       "piotroski": 4,
-      "altman_z": 45.92,
-      "upside_pct": 74.3,
+      "altman_z": 46.09,
+      "upside_pct": 65.2,
       "fundamental_score": 77.8,
       "tech_score": 34.6,
       "final_score": 56.2
@@ -70,41 +70,41 @@
       "altman_z": 2.5,
       "upside_pct": null,
       "fundamental_score": 56.9,
-      "tech_score": 50.4,
-      "final_score": 53.6
+      "tech_score": 53.5,
+      "final_score": 55.2
     },
     {
       "market": "US",
       "ticker": "META",
       "name": "Meta",
       "piotroski": 5,
-      "altman_z": 9.35,
-      "upside_pct": 17.5,
-      "fundamental_score": 66.3,
+      "altman_z": 9.6,
+      "upside_pct": 12.3,
+      "fundamental_score": 64.9,
       "tech_score": 39.5,
-      "final_score": 52.9
+      "final_score": 52.2
     },
     {
       "market": "US",
       "ticker": "MSFT",
       "name": "Microsoft",
       "piotroski": 5,
-      "altman_z": 8.22,
-      "upside_pct": 36.7,
-      "fundamental_score": 71.2,
+      "altman_z": 8.42,
+      "upside_pct": 32.4,
+      "fundamental_score": 69.9,
       "tech_score": 33.9,
-      "final_score": 52.5
+      "final_score": 51.9
     },
     {
       "market": "US",
       "ticker": "TSLA",
       "name": "Tesla",
       "piotroski": 5,
-      "altman_z": 18.52,
-      "upside_pct": 12.4,
-      "fundamental_score": 66.1,
+      "altman_z": 18.53,
+      "upside_pct": 12.6,
+      "fundamental_score": 66.2,
       "tech_score": 34.8,
-      "final_score": 50.4
+      "final_score": 50.5
     },
     {
       "market": "KR",
@@ -114,19 +114,8 @@
       "altman_z": 2.1,
       "upside_pct": null,
       "fundamental_score": 60.5,
-      "tech_score": 34.4,
-      "final_score": 47.5
-    },
-    {
-      "market": "KR",
-      "ticker": "000270",
-      "name": "기아",
-      "piotroski": 6,
-      "altman_z": 2.42,
-      "upside_pct": null,
-      "fundamental_score": 45.4,
-      "tech_score": 42.5,
-      "final_score": 44.0
+      "tech_score": 33.8,
+      "final_score": 47.1
     },
     {
       "market": "KR",
@@ -136,8 +125,8 @@
       "altman_z": 2.13,
       "upside_pct": null,
       "fundamental_score": 49.5,
-      "tech_score": 34.2,
-      "final_score": 41.9
+      "tech_score": 34.9,
+      "final_score": 42.2
     },
     {
       "market": "KR",
@@ -147,8 +136,19 @@
       "altman_z": 0.85,
       "upside_pct": null,
       "fundamental_score": 32.0,
-      "tech_score": 49.8,
-      "final_score": 40.9
+      "tech_score": 51.0,
+      "final_score": 41.5
+    },
+    {
+      "market": "KR",
+      "ticker": "000270",
+      "name": "기아",
+      "piotroski": 6,
+      "altman_z": 2.42,
+      "upside_pct": null,
+      "fundamental_score": 45.4,
+      "tech_score": 36.7,
+      "final_score": 41.0
     },
     {
       "market": "KR",
@@ -158,8 +158,8 @@
       "altman_z": 1.5,
       "upside_pct": null,
       "fundamental_score": 35.3,
-      "tech_score": 43.7,
-      "final_score": 39.5
+      "tech_score": 43.3,
+      "final_score": 39.3
     },
     {
       "market": "KR",
@@ -169,8 +169,8 @@
       "altman_z": 0.67,
       "upside_pct": null,
       "fundamental_score": 47.8,
-      "tech_score": 26.1,
-      "final_score": 37.0
+      "tech_score": 25.9,
+      "final_score": 36.8
     },
     {
       "market": "KR",
@@ -180,8 +180,8 @@
       "altman_z": 1.1,
       "upside_pct": null,
       "fundamental_score": 16.6,
-      "tech_score": 52.0,
-      "final_score": 34.3
+      "tech_score": 54.4,
+      "final_score": 35.5
     },
     {
       "market": "KR",
@@ -191,8 +191,8 @@
       "altman_z": 0.45,
       "upside_pct": null,
       "fundamental_score": 30.0,
-      "tech_score": 38.2,
-      "final_score": 34.1
+      "tech_score": 39.7,
+      "final_score": 34.9
     },
     {
       "market": "KR",
@@ -202,8 +202,8 @@
       "altman_z": 0.8,
       "upside_pct": null,
       "fundamental_score": 26.2,
-      "tech_score": 38.6,
-      "final_score": 32.4
+      "tech_score": 37.9,
+      "final_score": 32.0
     }
   ]
 }
