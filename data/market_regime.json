@@ -1,5 +1,5 @@
 {
-  "detected_at": "2027-01-01T02:18:56.524760",
+  "detected_at": "2027-01-02T02:19:47.206593",
   "us": {
     "regime": "SIDEWAYS",
     "confidence": 0.65,
@@ -10,13 +10,13 @@
       "SIDEWAYS": 0.65
     },
     "metrics": {
-      "price": NaN,
-      "ma50": NaN,
+      "price": 723.41,
+      "ma50": 733.79,
       "ma200": NaN,
-      "vol_20d_ann": 20.5,
+      "vol_20d_ann": 20.7,
       "vol_1y_ann": NaN,
       "vol_ratio": NaN,
-      "ret_30d_pct": NaN,
+      "ret_30d_pct": -0.91,
       "above_ma200": false,
       "golden_cross": false
     },
